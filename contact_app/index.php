@@ -24,9 +24,7 @@
         <div class="container mt-5">
         <div class="card-body">
 
-
-        <h2>Contact List</h2>
-        
+        <h2>Contact List</h2>    
 
         <table class="table">
             <tr>
