@@ -14,7 +14,7 @@
     <div class="alert alert-success text-center">Contact deleted successfully!</div>
 
     <?php elseif (isset($_GET['deleted']) && $_GET['deleted'] == 0): ?>
-    <div class="alert alert-danger text-center">Delete failed. Record not found.</div>
+    <div class="alert alert-danger text-center">Delete failed. Record not found!</div>
     <?php endif; ?>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
